@@ -1,0 +1,59 @@
+.geom-convert{
+    height: 100%;
+    width: 100%;
+    .geom-text{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 372px;
+        .convert_btn{
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            margin: 0px 5px;
+        }
+        .content{
+            // width: calc(100% - 64px)/2;
+            width: 800px;
+            height: 100%;
+            .head{
+                height: 32px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                .sub-title{
+                    font-size: 16px;
+                    font-weight: 700;
+                }
+                .example-laod{
+                    font-size: 14px;
+                    font-weight: 700;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+    .tool-btn{
+        display: flex;
+        justify-content: space-between;
+        height: 32px;
+        margin: 5px 0px;
+        .btn-group{
+            .ant-btn{
+                margin: 0px 3px;
+            }
+        }
+        .coordinate-display{
+            display: flex;
+            align-items: center;
+            .coordinate-text{
+                width: 400px;
+                margin-left: 5px;
+            }
+        }
+    }
+    .geom-map{
+        height: calc(100% - 482px - 42px);
+        width: 100%;
+    }
+}
