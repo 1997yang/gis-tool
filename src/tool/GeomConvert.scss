@@ -21,13 +21,20 @@
                 display: flex;
                 align-items: center;
                 justify-content: space-between;
+                margin-bottom: 3px;
                 .sub-title{
                     font-size: 16px;
                     font-weight: 700;
                 }
                 .example-laod{
+                    width: 80px;
+                    height: 32px;
+                    line-height: 32px;
                     font-size: 14px;
                     font-weight: 700;
+                    color: #419bf9;
+                    background-color: rgba($color: #1e314d, $alpha: 0.9);
+                    border-radius: 5px;
                     cursor: pointer;
                 }
             }
@@ -39,11 +46,30 @@
         height: 32px;
         margin: 5px 0px;
         .btn-group{
-            .ant-btn{
+            width: 32%;
+            display: flex;
+            .btn-group-item{
                 margin: 0px 3px;
+                width: 30%;
+                line-height: 32px;
+                text-align: center;
+                border-radius: 5px;
+                &.copy{
+                    background-color: #1e2f49;
+                    color: #4183f2;
+                }
+                &.download{
+                    background-color: #27453f;
+                    color: #7bef87;
+                }
+                &.addToMap{
+                    background-color: #312e55;
+                    color: #c870ff;
+                }
             }
         }
         .coordinate-display{
+            width: 65%;
             display: flex;
             align-items: center;
             .coordinate-text{

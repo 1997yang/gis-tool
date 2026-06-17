@@ -36,6 +36,7 @@ export default class ConverterMain extends Component {
       <div className="geom-map" style={{width:'100%',height:'300px'}}>
         <MapWidgetUI ref={ref =>this.map = ref} onLatLng={this._onLatLng}/>
       </div>
+      <GeomDiff onAddLayer={this._onAddLayer}/>
     </div>
   }
 }

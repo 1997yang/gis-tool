@@ -13,6 +13,7 @@
     "antd": "^6.4.4",
     "leaflet": "^1.9.4",
     "leaflet-draw": "^1.0.4",
+    "papaparse": "^5.5.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "turf": "^3.0.14",

@@ -172,7 +172,11 @@ export default class GeomConvert extends Component {
     });
   }
   _onChange = (e, type) => {
-    if (type === "wkt") {
+    if (type === "geofence") {
+      this.setState({
+        geofence: e.target.value
+      })
+    } else if(type === "wkt") {
       this.setState({
         wkt: e.target.value
       })
@@ -236,7 +240,7 @@ export default class GeomConvert extends Component {
         <div className="content">
           <div className="head">
             <div className="sub-title">Geofence Coordinates</div>
-            <Button className="example-laod" onClick={()=>this.loadExample("geofence")}>加载示例</Button>
+            <div className="example-laod" onClick={()=>this.loadExample("geofence")}>加载示例</div>
           </div>
           <TextArea value={geofence} rows={15} onChange={(e) => this._onChange(e, "geofence")} />
         </div>
@@ -249,7 +253,7 @@ export default class GeomConvert extends Component {
         <div className="content">
           <div className="head">
             <div className="sub-title">Well-Known-Text</div>
-            <Button className="example-laod" onClick={()=>this.loadExample("wkt")}>加载示例</Button>
+            <div className="example-laod" onClick={()=>this.loadExample("wkt")}>加载示例</div>
           </div>
           <TextArea value={wkt} rows={15} onChange={(e) => this._onChange(e, "wkt")} />
         </div>
@@ -262,7 +266,7 @@ export default class GeomConvert extends Component {
         <div className="content">
           <div className="head">
             <div className="sub-title">GeoJSON</div>
-            <Button className="example-laod" onClick={()=>this.loadExample("json")}>加载示例</Button>
+            <div className="example-laod" onClick={()=>this.loadExample("json")}>加载示例</div>
           </div>
           <TextArea value={geom} rows={15} onChange={(e) => this._onChange(e, "json")} />
         </div>
@@ -271,9 +275,12 @@ export default class GeomConvert extends Component {
 
       <div className="tool-btn">
         <div className="btn-group">
-          <Button variant="dashed" type="primary" ghost onClick={this.copyContent}><CopyOutlined />复制</Button>
+          <div className="btn-group-item copy" onClick={this.copyContent}><CopyOutlined />复制</div>
+          <div className="btn-group-item download" onClick={this.download}><DownloadOutlined />下载</div>
+          <div className="btn-group-item addToMap" onClick={this.addToMap}><SendOutlined />添加到地图</div>
+          {/* <Button variant="dashed" type="primary" ghost onClick={this.copyContent}><CopyOutlined />复制</Button>
           <Button variant="dashed" style={{background:"#9cd9d9"}} onClick={this.download}><DownloadOutlined />下载</Button>
-          <Button variant="dashed" type="primary" danger ghost onClick={this.addToMap}><SendOutlined />添加到地图</Button>
+          <Button variant="dashed" type="primary" danger ghost onClick={this.addToMap}><SendOutlined />添加到地图</Button> */}
         </div>
 
         <div className="coordinate-display">
